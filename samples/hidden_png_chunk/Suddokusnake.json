@@ -1,0 +1,7 @@
+{
+  "file": "samples/png_chunk/Suddokusnake.png",
+  "technique": "Hidden PNG chunk",
+  "tool": "strings",
+  "flag": "TARTARUS{G*ndu_Gujrati}",
+  "password": null
+}
