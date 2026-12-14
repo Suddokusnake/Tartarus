@@ -1,0 +1,1 @@
+I took a photo of my friend's ID card, converted it to PNG (`Suddokusnake.png`), and added a custom `tEXt` chunk right before `IEND` containing my flag with a valid CRC-32 checksum. The image still opens normally, and running `strings Suddokusnake.png | grep TARTARUS` pulls out the exact flag.
